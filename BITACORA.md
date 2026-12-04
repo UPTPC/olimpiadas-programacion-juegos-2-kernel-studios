@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Paso 2 (Utilidades DRY): creación de `scripts/nucleo/UtilidadesJuego.gd` (`class_name UtilidadesJuego`) con funciones estáticas de saneamiento (`sanear_flotante`, `sanear_entero`), fórmulas escaladas (`calcular_costo_escalado`, `calcular_produccion_escalada`, `obtener_hito_visual`) y formateo compacto para UI (`formatear_dinero`, `formatear_watts`, `formatear_temperatura`).
+- **Estado:** `UtilidadesJuego.gd` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 3 (`GestorEconomia.gd`).
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Paso 1 (Arquitectura base): creación de estructura de directorios en español con `.gitkeep`, configuración responsive/Compatibility en `project.godot` (720x1280, `canvas_items`, `expand`, filtro `Nearest`), `.gitignore`, `.gitattributes` (`LF`) y verificación de `LICENSE` (GNU GPL v3.0).
 - **Estado:** Proyecto base listo para abrir en Godot 4.7.2; pendiente Paso 2 (Autoloads del núcleo).
 
