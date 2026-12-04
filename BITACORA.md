@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Paso 5 (Persistencia JSON): creación de `globales/GestorGuardado.gd` con guardado en `user://byte_empire_save.json`, respaldo `.bak`, migración de esquema (`VERSION_ESQUEMA = 1`), autoguardado cada 30 s, guardado en cierre/pausa móvil y registro como Autoload en `project.godot`.
+- **Estado:** `GestorGuardado` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 6 (Escena raíz responsive e integración).
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Paso 4 (Salas y Contratos): creación de `globales/GestorSalas.gd` con límite de 6 salas (`Sala A` a `Sala F`), slots 4x4 (PCs/Racks), contratos por rango (`D` a `S`), recálculo de métricas eléctricas/térmicas/producción y registro como Autoload en `project.godot`.
 - **Estado:** `GestorSalas` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 5 (`GestorGuardado.gd`).
 
