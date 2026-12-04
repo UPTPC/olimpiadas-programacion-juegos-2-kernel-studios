@@ -1,0 +1,11 @@
+# Normalización automática por defecto
+* text=auto
+
+# Forzar finales de línea LF para archivos de Godot y documentación
+*.gd text eol=lf
+*.tscn text eol=lf
+*.tres text eol=lf
+*.godot text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.cfg text eol=lf

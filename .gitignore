@@ -1,0 +1,33 @@
+# Godot 4.7+ cache y archivos generados del editor
+.godot/
+*.translation
+
+# Mono / C# (por si se habilita en el futuro)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Exportaciones y empaquetados (Web, Android, Desktop)
+*.apk
+*.aab
+*.html
+*.wasm
+*.pck
+*.zip
+*.exe
+*.x86_64
+*.dmg
+*.ipa
+export_presets.cfg
+
+# Guardados locales de prueba
+*.save
+byte_empire_save.json
+
+# Archivos temporales del sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~

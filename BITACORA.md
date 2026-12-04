@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Paso 1 (Arquitectura base): creación de estructura de directorios en español con `.gitkeep`, configuración responsive/Compatibility en `project.godot` (720x1280, `canvas_items`, `expand`, filtro `Nearest`), `.gitignore`, `.gitattributes` (`LF`) y verificación de `LICENSE` (GNU GPL v3.0).
+- **Estado:** Proyecto base listo para abrir en Godot 4.7.2; pendiente Paso 2 (Autoloads del núcleo).
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Actualización de `AGENTS.md` y `README.md` con el mapa explícito de ramas (`main`, `luis`, `eliel`, `felix`), regla de commits atómicos (`Conventional Commits` en español), principio DRY y declaración de uso ético de IA bajo **GNU GPL v3.0**.
 - **Estado:** Gobernanza actualizada; sin archivos `.gd` pendientes de compilación.
 
