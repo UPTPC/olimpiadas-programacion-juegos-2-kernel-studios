@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Paso 3 (Economía y Monetización): creación de `globales/GestorEconomia.gd` con doble moneda (`creditos`, `gemas`), ingresos pasivos en `_process`, *boosts* temporales, Pase de Fundador (+25%), señales oficiales y registro como Autoload en `project.godot`.
+- **Estado:** `GestorEconomia` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 4 (`GestorSalas.gd`).
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Paso 2 (Utilidades DRY): creación de `scripts/nucleo/UtilidadesJuego.gd` (`class_name UtilidadesJuego`) con funciones estáticas de saneamiento (`sanear_flotante`, `sanear_entero`), fórmulas escaladas (`calcular_costo_escalado`, `calcular_produccion_escalada`, `obtener_hito_visual`) y formateo compacto para UI (`formatear_dinero`, `formatear_watts`, `formatear_temperatura`).
 - **Estado:** `UtilidadesJuego.gd` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 3 (`GestorEconomia.gd`).
 

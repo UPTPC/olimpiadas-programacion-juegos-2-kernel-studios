@@ -13,11 +13,14 @@ config_version=5
 config/name="Byte Empire"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 
+[autoload]
+
+GestorEconomia="*res://globales/GestorEconomia.gd"
+
 [display]
 
 window/size/viewport_width=720
 window/size/viewport_height=1280
-window/size/resizable=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 window/handheld/orientation=6
@@ -27,4 +30,3 @@ window/handheld/orientation=6
 textures/canvas_textures/default_texture_filter=0
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
-renderer/rendering_method.web="gl_compatibility"
