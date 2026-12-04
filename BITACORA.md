@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Paso 4 (Salas y Contratos): creación de `globales/GestorSalas.gd` con límite de 6 salas (`Sala A` a `Sala F`), slots 4x4 (PCs/Racks), contratos por rango (`D` a `S`), recálculo de métricas eléctricas/térmicas/producción y registro como Autoload en `project.godot`.
+- **Estado:** `GestorSalas` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 5 (`GestorGuardado.gd`).
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Paso 3 (Economía y Monetización): creación de `globales/GestorEconomia.gd` con doble moneda (`creditos`, `gemas`), ingresos pasivos en `_process`, *boosts* temporales, Pase de Fundador (+25%), señales oficiales y registro como Autoload en `project.godot`.
 - **Estado:** `GestorEconomia` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 4 (`GestorSalas.gd`).
 

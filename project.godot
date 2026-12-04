@@ -16,6 +16,7 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 [autoload]
 
 GestorEconomia="*res://globales/GestorEconomia.gd"
+GestorSalas="*res://globales/GestorSalas.gd"
 
 [display]
 
