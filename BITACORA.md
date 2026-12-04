@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Paso 6 (Escena raíz responsive): creación de `scripts/nucleo/ControladorPrincipal.gd` y `escenas/principal/juego_principal.tscn` (`FondoBase`, `ContenedorMundo` para Eliel y `CapaHUD` capa 10 para Félix), configurada como `run/main_scene` en `project.godot`.
+- **Estado:** Arquitectura base del Día 1 completada y verificada en Godot 4.7.2 (`godot --headless --quit` sin errores). Listo para integración de Eliel y Félix.
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Paso 5 (Persistencia JSON): creación de `globales/GestorGuardado.gd` con guardado en `user://byte_empire_save.json`, respaldo `.bak`, migración de esquema (`VERSION_ESQUEMA = 1`), autoguardado cada 30 s, guardado en cierre/pausa móvil y registro como Autoload en `project.godot`.
 - **Estado:** `GestorGuardado` verificado sin errores ni advertencias en Godot 4.7.2; pendiente Paso 6 (Escena raíz responsive e integración).
 
