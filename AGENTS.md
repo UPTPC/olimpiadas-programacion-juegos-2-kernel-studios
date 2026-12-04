@@ -24,12 +24,18 @@ Para evitar conflictos de fusión en Git, cada integrante trabaja exclusivamente
 
 ---
 
-## 3. Reglas de Git y Flujo de Ramas
+## 3. Mapa de Ramas, Responsables y Reglas de Git
+| Rama | Responsable | Propósito |
+| :--- | :--- | :--- |
+| `main` | Equipo / Capitán | Producción y evaluación oficial; **solo merges 100% estables y probados** |
+| `luis` | **Luis** (`@luisjimenez31377-tech`) | Capitán, Core, Autoloads, monetización e integración |
+| `eliel` | **Eliel** (`@Tech-Flow-404`) | Backend, simulación de salas, cuarto técnico y pisos 2–4 |
+| `felix` | **Felix** (`@felixbracho771-lgtm`) | UI/UX, balance de datos `.tres`, recursos visuales y QA |
+
 1. **Aislamiento de roles:** Nadie modifica carpetas ni archivos fuera de su rol sin autorización explícita del Capitán (Luis).
-2. **Rama base de desarrollo:** Todo desarrollo parte de la rama `luis` (integración hacia `avance` y despliegue en `produccion`).
-3. **Protección de `main`:** La rama `main` solo se actualiza cuando un hito está 100% estable, compilado y probado.
-4. **Commits claros:** Mensajes cortos y descriptivos en español indicando el módulo afectado (ej. `feat(datacenter): lógica de racks`).
-5. **Propiedad intelectual:** Prohibido subir recursos gráficos, tipografías o audios de terceros sin licencia libre compatible con GNU GPL v3.0.
+2. **Commits atómicos obligatorios (`Conventional Commits` en español):** Generar un commit atómico por cada módulo, archivo o actualización funcional realizada en la rama activa (ej. `feat(datacenter): lógica de racks`, `fix(economia): clamping de créditos`).
+3. **Protección de `main`:** La rama `main` solo recibe merges 100% estables, compilados y verificados (integración previa en `avance` / despliegue en `produccion`).
+4. **Uso ético de IA y propiedad intelectual (GNU GPL v3.0):** Toda asistencia con IA debe respetar código original o compatible con **GNU GPL v3.0**, sin introducir recursos gráficos, tipografías, audios ni código propietario de terceros sin licencia libre verificable.
 
 ---
 
@@ -51,4 +57,5 @@ Todo script nuevo o editado debe cumplir sin excepción:
 3. **Comunicación desacoplada:**
    - Prohibido acoplar nodos mediante rutas frágiles (`get_node("../../...")`) entre sistemas distintos.
    - Toda comunicación entre UI, Salas y Núcleo se realiza mediante **señales oficiales** emitidas por los Autoloads (`GestorEconomia`, `GestorSalas`, `GestorGuardado`).
-4. **Integridad de datos:** Cualquier modificación de economía, energía o guardado debe respetar las reglas de `SANEAMIENTO_DATOS.md`.
+4. **Principio DRY (Don't Repeat Yourself):** Cero código repetitivo; extraer lógica común en funciones utilitarias centralizadas o helpers compartidos dentro del módulo correspondiente.
+5. **Integridad de datos:** Cualquier modificación de economía, energía o guardado debe respetar las reglas de `SANEAMIENTO_DATOS.md`.

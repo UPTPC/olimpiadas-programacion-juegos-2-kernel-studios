@@ -7,6 +7,11 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Actualización de `AGENTS.md` y `README.md` con el mapa explícito de ramas (`main`, `luis`, `eliel`, `felix`), regla de commits atómicos (`Conventional Commits` en español), principio DRY y declaración de uso ético de IA bajo **GNU GPL v3.0**.
+- **Estado:** Gobernanza actualizada; sin archivos `.gd` pendientes de compilación.
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Creación de la rama de trabajo `luis` a partir de `avance`.
   - Documentación maestra inicial en raíz: `AGENTS.md`, `AHORRO_TOKENS.md`, `SANEAMIENTO_DATOS.md`, `BITACORA.md` y actualización ejecutiva de `README.md`.
   - Definición de arquitectura base, mapa de propiedad de carpetas por rol y gobernanza bajo licencia **GNU GPL v3.0**.

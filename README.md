@@ -51,12 +51,18 @@ El jugador comienza en un cuarto provisional y escala su corporación tecnológi
 
 ---
 
-## Flujo de Ramas y Reglas de Competencia
-- **`luis`:** Rama de desarrollo base del proyecto (ver `AGENTS.md`).
-- **`avance`:** Rama de integración y pruebas del equipo.
-- **`produccion`:** Rama para despliegues en tiempo real.
-- **`main`:** Rama oficial de evaluación (solo recibe código 100% estable y probado).
-- **Propiedad intelectual:** Todo asset (audio, imagen, fuente) debe ser propio o de licencia libre compatible con **GNU GPL v3.0**.
+## Flujo de Ramas, Commits Atómicos y Reglas de Competencia
+| Rama | Responsable | Alcance |
+| :--- | :--- | :--- |
+| `main` | Equipo / Capitán | Producción y evaluación; solo merges 100% estables y probados |
+| `luis` | **Luis** | Capitán, Core, Autoloads, monetización e integración |
+| `eliel` | **Eliel** | Backend, simulación de salas, cuarto técnico y pisos 2–4 |
+| `felix` | **Felix** | UI/UX, balance de datos `.tres`, recursos visuales y QA |
+
+- **Ramas auxiliares de competencia:** `avance` (integración de equipo) y `produccion` (despliegues en tiempo real).
+- **Commits atómicos (`Conventional Commits` en español):** Cada módulo, archivo o actualización funcional en la rama activa debe quedar registrada en un commit atómico (ej. `docs(gobernanza): ...`, `feat(economia): ...`).
+- **Principio DRY:** Cero código repetitivo; priorizar funciones utilitarias centralizadas y comunicación por señales.
+- **Uso ético de IA y propiedad intelectual:** Todo código asistido por IA y cada asset (audio, imagen, fuente) debe ser propio o compatible con **GNU GPL v3.0**.
 
 ---
 
