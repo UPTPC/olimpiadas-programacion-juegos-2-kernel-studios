@@ -7,6 +7,12 @@ Registro compacto de avances por fecha, rama, responsable, cambios y estado de c
 
 ### [2026-12-04] | Rama: `luis` | Responsable: Luis
 - **Cambios:**
+  - Verificación y Estrés: creación de `pruebas/PruebaEstresMotor.gd` y `pruebas/prueba_estres_motor.tscn` (Fase 1: simulación de jugador real de 30 min, 6 salas, contratos D–S, compras rechazadas y persistencia JSON; Fase 2: 10,000 ciclos de estrés con `NAN`/`INF`/extremos y 500 ciclos JSON).
+  - Resultados reales en Godot 4.7.2 (`--headless`): `453.481 ms` totales (`0.04535 ms/ciclo`, sin cuellos de botella < `16.6 ms`), memoria estática `24.173 MB` -> `24.179 MB` (`+6.07 KB`), `✅ TODAS LAS PRUEBAS SUPERADAS`.
+- **Estado:** Suite de pruebas superada al 100%; lista la rama `luis` para revisión y push manual.
+
+### [2026-12-04] | Rama: `luis` | Responsable: Luis
+- **Cambios:**
   - Paso 6 (Escena raíz responsive): creación de `scripts/nucleo/ControladorPrincipal.gd` y `escenas/principal/juego_principal.tscn` (`FondoBase`, `ContenedorMundo` para Eliel y `CapaHUD` capa 10 para Félix), configurada como `run/main_scene` en `project.godot`.
 - **Estado:** Arquitectura base del Día 1 completada y verificada en Godot 4.7.2 (`godot --headless --quit` sin errores). Listo para integración de Eliel y Félix.
 
