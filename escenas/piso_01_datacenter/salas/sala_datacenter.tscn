@@ -1,0 +1,79 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/piso_01_datacenter/SalaDataCenter.gd" id="1_sala"]
+[ext_resource type="PackedScene" path="res://escenas/piso_01_datacenter/espacios/espacio_equipo.tscn" id="2_espacio"]
+[ext_resource type="PackedScene" path="res://escenas/piso_01_datacenter/espacios/cuarto_tecnico.tscn" id="3_cuarto"]
+
+[node name="SalaDataCenter" type="Node2D"]
+script = ExtResource("1_sala")
+
+[node name="EtiquetaTituloSala" type="Label" parent="."]
+offset_left = -310.0
+offset_top = -356.0
+offset_right = 310.0
+offset_bottom = -332.0
+theme_override_colors/font_color = Color(0.92, 0.96, 1, 1)
+theme_override_font_sizes/font_size = 15
+text = "Sala A · Nv.1 (Casero / Provisional · Hito 1)"
+horizontal_alignment = 1
+
+[node name="EtiquetaAlerta" type="Label" parent="."]
+visible = false
+offset_left = -260.0
+offset_top = -330.0
+offset_right = 260.0
+offset_bottom = -308.0
+theme_override_colors/font_color = Color(1, 0.38, 0.32, 1)
+theme_override_font_sizes/font_size = 13
+text = "ALERTA: Eficiencia al 50%"
+horizontal_alignment = 1
+
+[node name="BotonMejorarSala" type="Button" parent="."]
+offset_left = 100.0
+offset_top = -302.0
+offset_right = 305.0
+offset_bottom = -272.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 12
+text = "Subir Sala Nv.2 ($500)"
+
+[node name="ContenedorRacks" type="Node2D" parent="."]
+
+[node name="Rack0" parent="ContenedorRacks" instance=ExtResource("2_espacio")]
+position = Vector2(126, -65)
+tipo_slot = "rack"
+
+[node name="Rack1" parent="ContenedorRacks" instance=ExtResource("2_espacio")]
+position = Vector2(208, -24)
+tipo_slot = "rack"
+indice_slot = 1
+
+[node name="Rack2" parent="ContenedorRacks" instance=ExtResource("2_espacio")]
+position = Vector2(50, -27)
+tipo_slot = "rack"
+indice_slot = 2
+
+[node name="Rack3" parent="ContenedorRacks" instance=ExtResource("2_espacio")]
+position = Vector2(132, 14)
+tipo_slot = "rack"
+indice_slot = 3
+
+[node name="ContenedorPCs" type="Node2D" parent="."]
+
+[node name="PC0" parent="ContenedorPCs" instance=ExtResource("2_espacio")]
+position = Vector2(-132, -55)
+
+[node name="PC1" parent="ContenedorPCs" instance=ExtResource("2_espacio")]
+position = Vector2(-44, -11)
+indice_slot = 1
+
+[node name="PC2" parent="ContenedorPCs" instance=ExtResource("2_espacio")]
+position = Vector2(-208, -18)
+indice_slot = 2
+
+[node name="PC3" parent="ContenedorPCs" instance=ExtResource("2_espacio")]
+position = Vector2(-120, 27)
+indice_slot = 3
+
+[node name="CuartoTecnico" parent="." instance=ExtResource("3_cuarto")]
+position = Vector2(0, 228)
