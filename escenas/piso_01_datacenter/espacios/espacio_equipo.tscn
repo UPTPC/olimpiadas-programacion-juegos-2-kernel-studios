@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/piso_01_datacenter/EspacioEquipo.gd" id="1_espacio"]
+
+[node name="EspacioEquipo" type="Node2D"]
+script = ExtResource("1_espacio")
+
+[node name="BotonInteraccion" type="Button" parent="."]
+offset_left = -34.0
+offset_top = -54.0
+offset_right = 34.0
+offset_bottom = 12.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="EtiquetaEstado" type="Label" parent="."]
+offset_left = -48.0
+offset_top = -82.0
+offset_right = 48.0
+offset_bottom = -50.0
+theme_override_colors/font_color = Color(0.92, 0.96, 1, 1)
+theme_override_colors/font_outline_color = Color(0.04, 0.06, 0.1, 0.95)
+theme_override_constants/outline_size = 3
+theme_override_font_sizes/font_size = 11
+text = "PC #1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="BotonMejorar" type="Button" parent="."]
+offset_left = -40.0
+offset_top = 14.0
+offset_right = 40.0
+offset_bottom = 38.0
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 10
+text = "Mej. $120"
