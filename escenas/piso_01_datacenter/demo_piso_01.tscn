@@ -1,0 +1,152 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/piso_01_datacenter/DemoPiso01.gd" id="1_demo"]
+[ext_resource type="PackedScene" path="res://escenas/piso_01_datacenter/salas/sala_datacenter.tscn" id="2_sala"]
+
+[node name="DemoPiso01" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_demo")
+
+[node name="FondoBase" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0470588, 0.0627451, 0.0901961, 1)
+
+[node name="ContenedorMundo" type="Node2D" parent="."]
+position = Vector2(360, 600)
+
+[node name="SalaDataCenter" parent="ContenedorMundo" instance=ExtResource("2_sala")]
+
+[node name="PanelSuperior" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = 112.0
+grow_horizontal = 2
+
+[node name="Margen" type="MarginContainer" parent="PanelSuperior"]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="PanelSuperior/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="EtiquetaDemoBanner" type="Label" parent="PanelSuperior/Margen/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.82, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "DEMO LOCAL PISO 1 — DATA CENTER (ELIEL) · Toca las PCs activas para generar créditos"
+horizontal_alignment = 1
+
+[node name="FilaPrincipal" type="HBoxContainer" parent="PanelSuperior/Margen/VBox"]
+layout_mode = 2
+
+[node name="EtiquetaCreditos" type="Label" parent="PanelSuperior/Margen/VBox/FilaPrincipal"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 18
+text = "Créditos: $350 | Gemas: 5"
+
+[node name="EtiquetaIngresos" type="Label" parent="PanelSuperior/Margen/VBox/FilaPrincipal"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.42, 0.96, 0.62, 1)
+theme_override_font_sizes/font_size = 18
+text = "+$2/s"
+horizontal_alignment = 2
+
+[node name="FilaTecnica" type="HBoxContainer" parent="PanelSuperior/Margen/VBox"]
+layout_mode = 2
+
+[node name="EtiquetaEnergia" type="Label" parent="PanelSuperior/Margen/VBox/FilaTecnica"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.95, 0.86, 0.45, 1)
+theme_override_font_sizes/font_size = 14
+text = "Energía: 140 / 600 W"
+
+[node name="EtiquetaClima" type="Label" parent="PanelSuperior/Margen/VBox/FilaTecnica"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.95, 0.9, 1)
+theme_override_font_sizes/font_size = 14
+text = "Temp: 22.2 °C | Efic: 100%"
+horizontal_alignment = 2
+
+[node name="PanelInferior" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = -200.0
+offset_right = -12.0
+offset_bottom = -12.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="Margen" type="MarginContainer" parent="PanelInferior"]
+layout_mode = 2
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 8
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 8
+
+[node name="VBox" type="VBoxContainer" parent="PanelInferior/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="FilaSalas" type="HBoxContainer" parent="PanelInferior/Margen/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="FilaAcciones" type="HBoxContainer" parent="PanelInferior/Margen/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BotonDesbloquearSala" type="Button" parent="PanelInferior/Margen/VBox/FilaAcciones"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "+ Nueva Sala ($6.25K)"
+
+[node name="BotonCiclarContrato" type="Button" parent="PanelInferior/Margen/VBox/FilaAcciones"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Contrato: Rango D (x1.00)"
+
+[node name="FilaPruebas" type="HBoxContainer" parent="PanelInferior/Margen/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="BotonInyectarTest" type="Button" parent="PanelInferior/Margen/VBox/FilaPruebas"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "+$2.50K (Inyectar Test)"
+
+[node name="BotonReiniciarDemo" type="Button" parent="PanelInferior/Margen/VBox/FilaPruebas"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Reiniciar Partida Local"
+
+[node name="EtiquetaFeedback" type="Label" parent="PanelInferior/Margen/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.86, 0.96, 1)
+theme_override_font_sizes/font_size = 13
+text = "Listo: toca PC #1 para ganar créditos o compra/mejora equipos."
+horizontal_alignment = 1
+autowrap_mode = 2
