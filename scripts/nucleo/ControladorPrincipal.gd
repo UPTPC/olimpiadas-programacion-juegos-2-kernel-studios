@@ -7,7 +7,10 @@ signal orientacion_cambiada(es_horizontal: bool, tamano_viewport: Vector2)
 const ANCHO_REFERENCIA: float = 720.0
 const ALTO_REFERENCIA: float = 1280.0
 
+const RUTA_MENU_DEMO: String = "res://escenas/piso_01_datacenter/menu_inicio_demo.tscn"
+
 @onready var contenedor_mundo: Node2D = $ContenedorMundo
+@onready var capa_hud: CanvasLayer = $CapaHUD
 
 
 func _ready() -> void:
@@ -15,6 +18,11 @@ func _ready() -> void:
 	_actualizar_layout_responsive()
 	GestorSalas.recalcular_metricas_globales()
 	GestorSalas.sala_actualizada.emit(GestorSalas.indice_sala_actual)
+	if contenedor_mundo.get_child_count() == 0 and capa_hud != null and capa_hud.get_child_count() == 0:
+		if ResourceLoader.exists(RUTA_MENU_DEMO):
+			var escena_menu: PackedScene = load(RUTA_MENU_DEMO) as PackedScene
+			if escena_menu != null:
+				capa_hud.add_child(escena_menu.instantiate())
 
 
 func _on_viewport_size_changed() -> void:

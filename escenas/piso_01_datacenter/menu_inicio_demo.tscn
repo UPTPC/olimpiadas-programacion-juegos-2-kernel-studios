@@ -1,0 +1,74 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/piso_01_datacenter/MenuInicioDemo.gd" id="1_menu"]
+
+[node name="MenuInicioDemo" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Centro" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Tarjeta" type="PanelContainer" parent="Centro"]
+custom_minimum_size = Vector2(380, 0)
+layout_mode = 2
+
+[node name="Margen" type="MarginContainer" parent="Centro/Tarjeta"]
+layout_mode = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 24
+
+[node name="VBox" type="VBoxContainer" parent="Centro/Tarjeta/Margen"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="Titulo" type="Label" parent="Centro/Tarjeta/Margen/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.32, 0.88, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "BYTE EMPIRE"
+horizontal_alignment = 1
+
+[node name="Subtitulo" type="Label" parent="Centro/Tarjeta/Margen/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.76, 0.84, 0.94, 1)
+theme_override_font_sizes/font_size = 13
+text = "Kernel Studio · Rama serven (Demo Piso 1)"
+horizontal_alignment = 1
+
+[node name="BotonJugar" type="Button" parent="Centro/Tarjeta/Margen/VBox"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 16
+text = "JUGAR (Piso 1: Data Center)"
+
+[node name="BotonReiniciar" type="Button" parent="Centro/Tarjeta/Margen/VBox"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 14
+text = "Reiniciar Partida Local"
+
+[node name="BotonSalir" type="Button" parent="Centro/Tarjeta/Margen/VBox"]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_font_sizes/font_size = 14
+text = "Salir"
+
+[node name="EtiquetaEstado" type="Label" parent="Centro/Tarjeta/Margen/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.55, 0.92, 0.72, 1)
+theme_override_font_sizes/font_size = 12
+text = "Pulsa JUGAR para entrar al Data Center."
+horizontal_alignment = 1
